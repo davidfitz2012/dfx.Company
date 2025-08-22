@@ -1,0 +1,80 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.BasicTheme": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.1",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {}
+    }
+  },
+  "packages": {
+    "dfx.Company.Application": {
+      "path": "src/dfx.Company.Application/dfx.Company.Application.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.Domain.Shared": {
+      "path": "src/dfx.Company.Domain.Shared/dfx.Company.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.Application.Contracts": {
+      "path": "src/dfx.Company.Application.Contracts/dfx.Company.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.HttpApi": {
+      "path": "src/dfx.Company.HttpApi/dfx.Company.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.HttpApi.Client": {
+      "path": "src/dfx.Company.HttpApi.Client/dfx.Company.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.EntityFrameworkCore": {
+      "path": "src/dfx.Company.EntityFrameworkCore/dfx.Company.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.DbMigrator": {
+      "path": "src/dfx.Company.DbMigrator/dfx.Company.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.HttpApi.Host": {
+      "path": "src/dfx.Company.HttpApi.Host/dfx.Company.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "dfx.Company.Domain": {
+      "path": "src/dfx.Company.Domain/dfx.Company.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
